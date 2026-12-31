@@ -1,0 +1,14 @@
+# Capturas y sesiones sensibles
+captures/
+apks/
+.lzldroid_target
+
+# Binario pesado de frida-server (colocar frida-server arm64 aquí)
+Frida_Server/frida-server
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
